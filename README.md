@@ -1,2 +1,1 @@
-# aerowave-x-releases
-Public standalone installer releases for AeroWave X (.apk, .exe, .dmg, .AppImage). Source code remains private.
+# AeroWave X — Public Releases\n\nDownload standalone installers for **AeroWave X** (`.apk`, `.exe`, `.dmg`, `.AppImage`) from the [Releases page](https://github.com/ojuswankhede/aerowave-x-releases/releases/latest).\n\n> **Note:** This repository hosts public downloadable release binaries only (zero source code). Unsigned direct installers may display standard OS warning prompts (Play Protect, SmartScreen, Gatekeeper). For an instant warning-free install, use the **Fast Web App (PWA)** at https://aerowave-x.vercel.app.\n\n*Built by Ojus Wankhede.*\n
